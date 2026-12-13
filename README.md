@@ -2,6 +2,8 @@
 
 A single-page React app that builds Kenyan quotes and invoices with a live preview, M-Pesa payment details and print-to-PDF.
 
+**Live demo:** https://invoice-generator-ckt.pages.dev
+
 ![The form beside the live invoice preview](docs/desktop.png)
 
 <img src="docs/phone-preview.png" alt="Invoice preview at phone width" width="320">
