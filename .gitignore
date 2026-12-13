@@ -1,0 +1,8 @@
+node_modules/
+dist/
+.env*
+.wrangler/
+
+# Private working notes, not for the public repo
+BRIEF.md
+CLAUDE.md
